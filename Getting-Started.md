@@ -1,14 +1,18 @@
 ## Prerequisites
 
-1. If you don't already have one, create a [Wallee](https://app-wallee.com/user/signup) account and set up a space.
-2. Create an application user that is allowed to access the space you want to link to the WooCommerce store. In order to do that navigate to your account > application users. Here you can create your application user. After the user is created the userId will be shown including the secret. Not that down.
-3. Make sure that you grant the application users the necessary rights (Account Admin) in order to configure the webhooks, payment methods etc out of your woocommerce store. 
-3. Setup at least one each of processor, payment method and connector configuration.
+1. If you don't already have one, create a [wallee](https://app-wallee.com/user/signup) account and set up a space.
+2. Create an application user that is allowed to access the space you want to link to the WooCommerce store. In order to do that navigate to your **account > application users**. Here you can create your application user. After the user is created the userId will be shown including the secret.
+
+![Application user configuration](images/application_user.png)
+
+3. Make sure that you grant the application users the necessary rights (Account Admin) in order to configure the webhooks, payment methods etc. out of your WooCommerce store. 
+
+3. Setup at least one each of processor, payment method and connector configuration. More Information about the [processor concept](https://app-wallee.com/doc/payment) can be found in the documentation. 
 
 ## Installation
 
-1. Upload the extension files to the store's wp-conten/plugins directory using FTP/SSH.
-2. The plugin will now be visible under Plugins. You can install the plugin directly from here. After The Plugin is installed you can open the configuration. Make sure that you provide the User ID, Application User Key and the Space ID. The ID and the Key are shown when creating the application user. 
+1. Upload the extension files to the store's wp-content/plugins directory using FTP/SSH.
+2. The plugin will now be visible under **Plugins**. You can install the plugin directly from here. After The Plugin is installed you can open the configuration. Make sure that you provide the User ID, Application User Key and the Space ID. The ID and the Key are shown when creating the application user. 
 
 
 ![Application user configuration](images/plugin_configuration.png)

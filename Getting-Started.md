@@ -25,6 +25,17 @@ Once you stored the Application User ID, the space ID and the user Key the plugi
 
 Have a look at our documentation to get to know wallee in more details there are a lot of very interesting features that could be beneficial to you and save you a lot of money and time in your daily operations. Below there is just a list of the most important and most used features. 
 
+* [ESR Orange Einzahlungsscheine](https://wallee.com/features/esr.html)
+* [Document Templates](https://wallee.com/features/document-handling.html)
+* [Integrated Processors](https://app-wallee.com/en/processors)
+* [E-Mail Templates](https://wallee.com/features/document-handling.html)
+* [Cloud Printing](https://wallee.com/features/cloud-printing.html)
+* [Payment Routing](https://wallee.com/features/intelligent-payment-routing.html)
+
+## Demo
+
+You can also test the integration by having a look at our [Demo WooCommerce Store](https://demo2.sellxed.com/woocommerce/wallee/).
+
 ## Support
 
 If you have questions use the support form in your space or use the [online form](https://wallee.com/support.html). 

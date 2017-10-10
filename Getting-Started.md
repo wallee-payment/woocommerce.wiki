@@ -1,7 +1,7 @@
 ## Prerequisites
 
-1. If you don't already have one, create a [wallee](https://app-wallee.com/user/signup) account and set up a space.
-2. Create an application user that is allowed to access the space you want to link to the WooCommerce store. In order to do that navigate to your **account > application users**. Here you can create your application user. After the user is created the userId will be shown including the secret.
+1. If you don't already have one, create a [wallee](https://app-wallee.com/user/signup) account, set up a space and sign up for a WooCommerce account.
+2. Create an application user that is allowed to access the space you want to link to the WooCommerce store. Navigate to your account > application user and create your application user. The user ID and the authentication key will be shown to you.
 
 ![Application user configuration](images/application_user.png)
 

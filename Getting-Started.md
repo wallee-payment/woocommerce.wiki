@@ -1,13 +1,13 @@
 ## Prerequisites
 
 1. If you don't already have one, create a [wallee](https://app-wallee.com/user/signup) account, set up a space and sign up for a WooCommerce account.
-2. Create an application user that is allowed to access the space you want to link to the WooCommerce store. Navigate to your account > application user and create your application user. The user ID and the authentication key will be shown to you.
+2. Create an application user that is allowed to access the space you want to link to the WooCommerce store. Navigate to your wallee account > application user and create your application user. The user ID and the authentication key will be shown to you.
 
 ![Application user configuration](images/application_user.png)
 
 3. Make sure that you grant the application users the necessary rights (Account Admin) in order to configure the webhooks, payment methods etc. out of your WooCommerce store. 
 
-3. Setup at least one each of processor, payment method and connector configuration. More Information about the [processor concept](https://app-wallee.com/doc/payment) can be found in the documentation. 
+4. Setup at least one each of processor, payment method and connector configuration. More information about the [processor concept](https://app-wallee.com/doc/payment) can be found in the documentation. 
 
 ## Installation
 

@@ -12,7 +12,7 @@
 ## Installation
 
 1. Upload the extension files to the store's wp-content/plugins directory using FTP/SSH.
-2. The plugin will now be visible under **Plugins**. You can install the plugin directly from here. After The Plugin is installed you can open the configuration. Make sure that you provide the User ID, Application User Key and the Space ID. The ID and the Key are shown when creating the application user. 
+2. The plugin will now be visible under **Plugins**. You can install the plugin directly from here. After The Plugin is installed you can open the configuration. Make sure that you provide the User ID, Application User Key and the Space ID. The user ID and the application user key are shown when creating the application user. 
 
 
 ![Application user configuration](images/plugin_configuration.png)

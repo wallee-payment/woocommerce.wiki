@@ -12,18 +12,18 @@
 ## Installation
 
 1. Upload the extension files to the store's wp-content/plugins directory using FTP/SSH.
-2. The plugin will now be visible under **Plugins**. You can install the plugin directly from here. After the Plugin is installed, you can open the configuration. Make sure that you provide the user ID, application user key and the space ID. The user ID and the application user key are shown when creating the application user. 
+2. The plugin will now be visible under **Plugins**. You can install the plugin directly from here. After the plugin is installed, you can open the configuration. Make sure that you provide the user ID, application user key and the space ID. The user ID and the application user key are shown when creating the application user. 
 
 
 ![Application user configuration](images/plugin_configuration.png)
 
 ## Configuration
 
-Once you stored the Application User ID, the space ID and the user Key the plugin will configure itself automatically. It will automatically set up the necessary webhooks and pull the payment method configuration including descriptions. If you have not already set them up you can also set them up later. They will also be configured automatically at a later stage. 
+Once you stored the application user ID, the space ID and the user key, the plugin will configure itself automatically. It will set up the necessary webhooks and pull the payment method configuration including descriptions. If you have not set them up already, you can also set them up later. They will be configured automatically at a later stage, too. 
 
-## Further Information
+## Further information
 
-Have a look at our documentation to get to know wallee in more details there are a lot of very interesting features that could be beneficial to you and save you a lot of money and time in your daily operations. Below there is just a list of the most important and most used features. 
+Have a look at our documentation to get to know wallee in more details. There are a lot of interesting features that could be beneficial to you and save you a lot of money and time in your daily operations. Below there is just a list of the most important and most used features. 
 
 * [ESR Orange Einzahlungsscheine](https://wallee.com/features/esr.html)
 * [Document Templates](https://wallee.com/features/document-handling.html)
